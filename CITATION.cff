@@ -1,34 +1,48 @@
 cff-version: 1.2.0
-message: >-
-  If you use this code or data, please cite the accompanying methods article
-  (submitted to MethodsX) together with this repository.
+message: "If you use this software, please cite it using the metadata below."
 type: software
-title: "Behaviour analysis of Nile tilapia larvae exposed to triclosan and polyethylene microplastics: videos, tracking code and statistics"
+title: "NileTilapia_TCS-MP_Behaviour_Analysis: Overhead video tracking pipeline for free-swimming tilapia larvae in six-well plates"
+version: 1.0.0
+abstract: >-
+  Python scripts for tracking free-swimming Nile tilapia (Oreochromis niloticus)
+  larvae recorded from overhead in six-well plates on an LED backlight.
+  larval_tracker.py detects the six wells automatically, follows one larva per
+  well, ignores reflections in the well wall and exports per-larva locomotor
+  endpoints. larval_analysis.py fits linear mixed-effects models with
+  Holm-adjusted planned contrasts and draws the figures. The repository also
+  holds the recorded videos, output tables and trajectory images from a study
+  on polyethylene microplastics and triclosan exposure.
 authors:
-  - family-names: Sadat
-    given-names: Md. Ashfaq
-    affiliation: "Department of Fisheries Management, Bangladesh Agricultural University, Mymensingh, Bangladesh"
+  - given-names: "Md. Ashfaq"
+    family-names: Sadat
+    email: sadat43747@bau.edu.bd
+    affiliation: "Department of Fisheries Management, Bangladesh Agricultural University, Mymensingh-2202, Bangladesh"
+    orcid: "https://orcid.org/0000-0002-3812-4282"
+  - given-names: "Nayan Jyoti"
+    family-names: "Roy Kanok"
+    affiliation: "Department of Fisheries Management, Bangladesh Agricultural University, Mymensingh-2202, Bangladesh"
+    orcid: "https://orcid.org/0009-0006-0669-4631"
+  - given-names: Susmoy
+    family-names: Hazari
+    affiliation: "Department of Fisheries Management, Bangladesh Agricultural University, Mymensingh-2202, Bangladesh"
+    orcid: "https://orcid.org/0009-0005-6798-2306"
+  - given-names: Harunur
+    family-names: Rashid
+    affiliation: "Department of Fisheries Management, Bangladesh Agricultural University, Mymensingh-2202, Bangladesh"
+    orcid: "https://orcid.org/0000-0002-8573-1990"
+  - given-names: "Kizar Ahmed"
+    family-names: Sumon
+    affiliation: "Department of Fisheries Management, Bangladesh Agricultural University, Mymensingh-2202, Bangladesh"
+    orcid: "https://orcid.org/0000-0002-0257-023X"
 repository-code: "https://github.com/ashfaq-sadat/NileTilapia_TCS-MP_Behaviour_Analysis"
 license: MIT
-version: "1.0.0"
-date-released: "2026-11-15"
 keywords:
-  - Oreochromis niloticus
-  - larval behaviour
-  - triclosan
-  - microplastics
+  - larval fish behaviour
   - video tracking
   - OpenCV
-preferred-citation:
-  type: article
-  status: submitted
-  title: "A low-cost overhead recording and open-source tracking pipeline for quantifying free-swimming behaviour in tilapia larvae"
-  authors:
-    - family-names: Sadat
-      given-names: Md. Ashfaq
-    - family-names: Roy Kanok
-      given-names: Nayan Jyoti
-    - family-names: Sumon
-      given-names: Kizar Ahmed
-  journal: MethodsX
-  year: 2026
+  - Python
+  - six-well plate
+  - Nile tilapia
+  - triclosan
+  - microplastics
+  - aquatic toxicology
