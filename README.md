@@ -202,9 +202,9 @@ Check the `_wells.jpg` and `_tracks.jpg` images before trusting the numbers.
 This repository accompanies the following methods article, which has been submitted to
 *MethodsX*:
 
-> Sadat, M.A., Roy Kanok, N.J., Sumon, K.A. A low-cost overhead recording and open-source
-> tracking pipeline for quantifying free-swimming behaviour in tilapia larvae. *MethodsX*
-> (submitted).
+> Sadat, M.A., Kanok, N.J.R., Hazari, S., Rashid, H., Sumon, K.A. A low-cost overhead
+> recording and open-source tracking pipeline for quantifying free-swimming behaviour in
+> tilapia larvae. *MethodsX* (submitted).
 
 If you use the code or the data, please cite that article together with this repository (see
 `CITATION.cff`, or the "Cite this repository" button on GitHub). The volume, article number
